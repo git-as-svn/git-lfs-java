@@ -62,7 +62,7 @@ subprojects {
         api("com.google.code.findbugs:jsr305:3.0.2")
 
         testImplementation("com.google.guava:guava:33.8.0-jre")
-        testImplementation("org.testng:testng:7.12.0")
+        testImplementation("org.testng:testng:7.13.0")
     }
 
     idea {
